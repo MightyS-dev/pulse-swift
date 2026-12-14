@@ -3,7 +3,7 @@ import CoreFoundation
 
 internal enum PulseInfo {
     static let sdkName = "pulse-swift"
-    static let version = "0.9.8"
+    static let version = "1.0.0"
 }
 
 /// Settings passed to ``Pulse/initialize(appKey:options:)``.
